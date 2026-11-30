@@ -1,6 +1,6 @@
 # Graphics API Replacer
 
-**Authors**: TheRedDaemon, gynt  
+**Authors**: TheRedDaemon, gynt & Krarilotus  
 **Version**: 1.3.0  
 **Repository**: [https://github.com/TheRedDaemon/ucp_graphicsApiReplacer](https://github.com/TheRedDaemon/ucp_graphicsApiReplacer)
 
