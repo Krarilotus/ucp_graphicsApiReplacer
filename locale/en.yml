@@ -78,3 +78,6 @@ control.margin_descr: Window pixels to extend the scroll zone outward for window
 
 control.padding: Scroll Padding
 control.padding_descr: Window pixels to extend the scroll zone inward.
+
+qol: Quality of Life
+cat_display_camera: Display and camera

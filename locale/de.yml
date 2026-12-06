@@ -77,3 +77,6 @@ control.margin_descr: Anzahl Fensterpixel, um welche die Scrollzone nach außen 
 
 control.padding: Scroll Padding
 control.padding_descr: Anzahl Fensterpixel, um welche die Scrollzone nach innen erweitert werden soll.
+
+qol: Komfort
+cat_display_camera: Anzeige und Kamera
